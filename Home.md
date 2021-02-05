@@ -2,7 +2,7 @@
 Ce datapack est codé par cmoagcod pour le serveur FloPixel.
 
 ***
-Il propose de nombreuses fonctionnalités dont:
+### Il propose de nombreuses fonctionnalités dont:
 
 -un spawn avec message de bienvenue
 
