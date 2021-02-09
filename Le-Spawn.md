@@ -15,4 +15,4 @@ et
 ### Créer le spawn
 Pour créer le spawn, un ADMINISTRATEUR doit utiliser la commande suivante dans le tchat : `/function hub:setspawn`
 ### Aller au spawn
-Pour aller le spawn, un ADMINISTRATEUR doit utiliser la commande suivante dans le tchat : `/function hub:spawn`
+Pour aller au spawn, un ADMINISTRATEUR doit utiliser la commande suivante dans le tchat : `/function hub:spawn`
