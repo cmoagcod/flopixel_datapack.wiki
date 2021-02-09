@@ -12,9 +12,9 @@ Ce datapack est codé par cmoagcod pour le serveur FloPixel.
 
 -un système de freeze
 
--un système de ban si certains joueurs arrivent à contourner les sécurités habituelles (à venir)
+-un 1v1
 
--un 1v1 (à venir)
+-un système de ban si certains joueurs arrivent à contourner les sécurités habituelles (à venir)
 
 ***
 Le serveur est d'ailleurs build par le meilleur builder de tout les temps.
