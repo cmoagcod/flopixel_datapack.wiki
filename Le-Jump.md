@@ -2,7 +2,7 @@
 Les commandes liés au jump sont uniquement disponibles pour les ADMINISTRATEURS.
 ## Description :
 Le Jump est un mini-jeu intégré au datapack qui ne prend en charge QU'UN JUMP par map.
-Lors de la création du jump sera défini la position de votre map de jump, aucun bloc ne sera posé.
+Lors de la création du jump, sera défini la position de votre map de jump, aucun bloc ne sera posé.
 ## Fonctionnement :
 Deux commandes existe pour le Jump:
 
