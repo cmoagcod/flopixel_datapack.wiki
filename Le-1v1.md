@@ -1,5 +1,6 @@
 # Le 1v1
 Attention ce système est monofight.
+Les commandes liés au 1v1 sont uniquement disponibles pour les ADMINISTRATEURS.
 Il ne supporte qu'une arène.
 ## Description :
 Le 1v1 est un mode player vs player en arène de 30 x 30 blocs.
