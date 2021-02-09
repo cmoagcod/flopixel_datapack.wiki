@@ -5,8 +5,11 @@ Il ne supporte qu'une arène.
 Le 1v1 est un mode player vs player en arène de 30 x 30 blocs.
 ## Fonctionnement :
 Deux commandes existe pour le 1v1:
+
 -la commande de création du Lobby
+
 et
+
 -la commande de création de l'arène
 ### Créer le lobby
 1. Créer un lobby de 5 x 5 blocs.
