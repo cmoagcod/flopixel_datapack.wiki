@@ -6,8 +6,11 @@ Lors de la première connexion d'un joueur il arrivera au Spawn et un message de
 Si un joueur s'est déjà connecté et qu'il retourne au spawn rien ne se passera.
 ## Fonctionnement :
 Deux commandes existe pour le Spawn:
+
 -la commande de création du Spawn
+
 et
+
 -la commande de téléportation au Spawn.
 ### Créer le spawn
 Pour créer le spawn, un ADMINISTRATEUR doit utiliser la commande suivante dans le tchat : `/function hub:setspawn`
